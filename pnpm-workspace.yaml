@@ -4,6 +4,8 @@ packages:
 overrides:
   '@types/react': 19.3.0
   '@types/react-dom': 19.3.0
+  # 2026-12-20 security: GHSA-w3gc-668g-rf8f cross-spawn < 7.1.1
+  cross-spawn@7: ^7.1.1
 
 confirmModulesPurge: false
 
